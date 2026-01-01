@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#d4a017">
+  <title>Mario Abednego Sianipar</title>
+  <meta name="description" content="Portofolio elegan oleh Mario Abednego Sianipar — Web Developer & Digital Craftsman.">
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-YyEfQg6J8v5H3k5V1F8ZyD+6vqK7i5vUy6f0v0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0i0=" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Favicon (opsional) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>Ⓜ️</text></svg>">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container flex-between">
+      <a href="#home" class="logo">Mario<span>.</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#portfolio" class="nav-link">Work</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="#personal-gallery" class="nav-link">Gallery</a></li>
+        </ul>
+        <button id="themeToggle" aria-label="Toggle theme" class="theme-toggle">
+          <span class="sun-icon">☀️</span>
+          <span class="moon-icon">🌙</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="profile-frame">
+          <img src="gambar profil.jpeg" alt="Mario Abednego Sianipar" loading="lazy">
+        </div>
+        <h1 class="hero-title">Mario Abednego Sianipar</h1>
+        <p class="hero-subtitle">Web Developer & Digital Creator</p>
+        <p class="hero-desc">
+          Saya baru memulai perjalanan di dunia coding dan masih dalam tahap belajar. Setiap baris kode adalah tantangan 
+          sekaligus pengalaman baru bagi saya. Dengan konsistensi dan kemauan untuk terus belajar, 
+          saya percaya kemampuan saya akan terus berkembang..
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+<section id="portfolio" class="portfolio">
+  <div class="container">
+    <h2 class="section-heading">Selected Works</h2>
+    <div class="gallery-grid">
+      <!-- Proyek 1 -->
+      <div class="gallery-card">
+        <div class="gallery-image">
+          <img src="layout2.png" alt="HTMl" loading="lazy">
+        </div>
+        <div class="gallery-content">
+          <h3>Layout</h3>
+          <p class="tech">Saya sudah memahami cara membuat layout</p>
+        </div>
+      </div>
+
+      <!-- Proyek 2 -->
+      <div class="gallery-card">
+        <div class="gallery-image">
+          <img src="data mahasiswa2.png" alt="Medan Tourism App UI" loading="lazy">
+        </div>
+        <div class="gallery-content">
+          <h3>Form Data Mahasiswa</h3>
+          <p class="tech">Saya sudah menguasai cara membuat form data mahasiswa
+          </p>
+        </div>
+      </div>
+
+      <!-- Proyek 3 -->
+      <div class="gallery-card">
+        <div class="gallery-image">
+          <img src="mockup2.png" alt="Personal Branding Website" loading="lazy">
+        </div>
+        <div class="gallery-content">
+          <h3>Mockup</h3>
+          <p class="tech">Saya sudah tahu cara membuat mockup dengan baik</p>
+        </div>
+      </div>
+</section>
+
+<!-- Personal Gallery -->
+<section id="personal-gallery" class="personal-gallery">
+  <div class="container">
+    <h2 class="section-heading">Moments & Visuals</h2>
+    <p class="gallery-intro">Kumpulan momen, eksplorasi visual, dan catatan kreatif dari perjalanan saya.</p>
+    <div class="photo-grid">
+      <div class="photo-item"><img src="gambar 1.JPG" alt="Creative moment" loading="lazy"></div>
+      <div class="photo-item"><img src="gambar 2.JPG" alt="Design sketch" loading="lazy"></div>
+      <div class="photo-item"><img src="gambar 3.JPG" alt="Coffee and code" loading="lazy"></div>
+      <div class="photo-item"><img src="gambar 4.JPG" alt="Sunset workspace" loading="lazy"></div>
+      <div class="photo-item"><img src="gambar 5.JPG" alt="Team collaboration" loading="lazy"></div>
+      <div class="photo-item"><img src="gambar 6.JPG" alt="Digital art" loading="lazy"></div>
+      <div class="photo-item"><img src="gambar 7.JPG" alt="Digital art" loading="lazy"></div>
+      <div class="photo-item"><img src="gambar 8.JPG" alt="Digital art" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+  <!-- Contact -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2 class="section-heading"></h2>
+    <div class="contact-card">
+      <h3>Masukan Anda</h3>
+      <p>Bantu kami meningkatkan pengalaman digital Anda.</p>
+
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <input type="text" id="name" name="name" placeholder="Nama Anda" required>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" name="email" placeholder="Email Anda" required>
+        </div>
+        <div class="form-group">
+          <textarea id="message" name="message" placeholder="Tulis masukan Anda..." rows="5" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Kirim Masukan</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Tentang Saya -->
+      <div class="footer-col">
+        <h4>Mario Abednego Sianipar</h4>
+        <p class="footer-role">Web Developer & Digital Creator</p>
+        <p class="footer-about">
+          Membangun solusi digital yang elegan, fungsional, dan berdampak.
+        </p>
+
+        <div class="footer-contact-icons">
+          <div class="contact-item">
+            <i class="fas fa-envelope icon"></i>
+            <span>📧sianipar.mario22@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-whatsapp icon"></i>
+            <span>📞+62 821-2539-7025</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt icon"></i>
+            <span>📍Jakarta, Indonesia</span>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-instagram icon"></i>
+            <a href="https://www.instagram.com/marioabedngo_?igsh=MW9zcmhkOHcyNHlkcg==" target="_blank">📸@marioabedngo_</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigasi Cepat -->
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#personal-gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Info Tambahan -->
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Site Map</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Mario Abednego Sianipar </p>
+    </div>
+  </div>
+</footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Back to top" class="back-to-top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
